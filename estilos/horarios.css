@@ -1,0 +1,242 @@
+
+body,
+h1, h2, h3, h4, p {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #050505;
+    color: #ffffff;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.contenedor {
+    width: 88%;
+    max-width: 1300px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+
+.header {
+    background-color: #000000;
+    padding: 25px 0;
+    border-bottom: 1px solid #111111;
+}
+
+.header .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .logo {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.header .logo span {
+    color: #cfa86b;
+}
+
+.header .nav a {
+    color: #aaaaaa;
+    margin-left: 20px;
+    font-size: 0.8rem;
+}
+
+
+.detalle-pelicula {
+    background-color: #000000;
+    padding: 60px 0;
+    border-bottom: 1px solid #111111;
+}
+
+.detalle-contenido {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 45px;
+}
+
+.poster-pelicula {
+    flex: 0 0 260px;
+}
+
+.poster-pelicula img {
+    width: 100%;
+    border-radius: 6px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+.info-pelicula {
+    flex: 1 1 320px;
+}
+
+.info-pelicula .etiquetas {
+    display: flex;
+    gap: 20px;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    color: #cfa86b;
+    font-weight: 700;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+}
+
+.info-pelicula h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.info-pelicula .genero {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    color: #888888;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.info-pelicula .sinopsis {
+    color: #cccccc;
+    line-height: 1.7;
+    max-width: 640px;
+    font-size: 0.95rem;
+}
+
+
+.seccion-horarios {
+    padding: 50px 0 90px 0;
+}
+
+.seccion-horarios .titulo-seccion {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.9rem;
+    font-weight: 600;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.seccion-horarios .titulo-seccion::before {
+    content: "";
+    display: inline-block;
+    width: 3px;
+    height: 1.8rem;
+    background-color: #e50914;
+}
+
+/* Los salones se apilan uno debajo del otro, en orden, formando una
+   columna larga y angosta. Los horarios de cada salón se muestran al
+   lado de su nombre. */
+.grid-salas {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 700px;
+}
+
+.fila-salon {
+    background-color: #111111;
+    border: 1px solid #1c1c1c;
+    border-radius: 6px;
+    padding: 22px 24px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.fila-salon .nombre-salon {
+    color: #ffffff;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    flex: 0 0 110px;
+}
+
+.horarios-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.boton-hora {
+    padding: 10px 18px;
+    background-color: #1a1a1a;
+    border: 1px solid #333333;
+    color: #cccccc;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.boton-hora:hover {
+    border-color: #cfa86b;
+    color: #cfa86b;
+}
+
+.boton-hora.seleccionado {
+    background-color: #cfa86b;
+    border-color: #cfa86b;
+    color: #000000;
+}
+
+
+.boton-continuar {
+    margin-top: 45px;
+    padding: 16px 44px;
+    background-color: #cfa86b;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 0.8rem;
+    color: #000000;
+    transition: opacity 0.2s ease;
+}
+
+.boton-continuar:disabled {
+    background-color: #2a2a2a;
+    color: #777777;
+    cursor: not-allowed;
+}
+
+.boton-continuar:not(:disabled):hover {
+    opacity: 0.9;
+}
+
+
+.footer {
+    background-color: #000000;
+    padding: 30px 0;
+    font-size: 0.7rem;
+    color: #555555;
+    border-top: 1px solid #111111;
+}

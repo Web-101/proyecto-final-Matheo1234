@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "peliculaId": "conjuro",
+    "peliculaTitulo": "El Conjuro",
+    "imagen": "imagenes/El-conjuro.jpg",
+    "sala": "Salón 2",
+    "horario": "21:45",
+    "asientos": [
+      "D11"
+    ],
+    "total": 8,
+    "fecha": "2026-07-13T23:01:30.038Z",
+    "codigo": "CM-MRJTTT12"
+  }
+]

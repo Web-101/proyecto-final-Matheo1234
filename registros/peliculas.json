@@ -1,0 +1,189 @@
+[
+  {
+    "id": "lilo_stitch",
+    "titulo": "Lilo y Stitch",
+    "genero": "ANIMACIÓN / CIENCIA FICCIÓN",
+    "duracion": "1 HORA Y 25 MINUTOS",
+    "rating": "8.8",
+    "imagen": "imagenes/Lilo-Stitch.jpg",
+    "sinopsis": "Una niña hawaiana solitaria llamada Lilo adopta a una 'mascota' muy extraña, a quien llama Stitch. Lo que ella no sabe es que Stitch es un peligroso experimento alienígena que ha escapado de su planeta y está programado para destruir todo a su paso, pero juntos aprenderán el verdadero significado de la familia.",
+    "funciones": [
+      {
+        "sala": "Salón 1",
+        "horarios": [
+          "14:00",
+          "16:15"
+        ]
+      },
+      {
+        "sala": "Salón 2",
+        "horarios": [
+          "15:30",
+          "18:00"
+        ]
+      },
+      {
+        "sala": "Salón 3",
+        "horarios": [
+          "17:00"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reyleon",
+    "titulo": "El Rey León (1994)",
+    "genero": "ANIMACIÓN / DRAMA",
+    "duracion": "1 HORA Y 28 MINUTOS",
+    "rating": "9.1",
+    "imagen": "imagenes/Rey-leon.jpg",
+    "sinopsis": "Tras la trágica muerte de su padre, el rey Mufasa, el pequeño león Simba es engañado por su malvado tío Scar y huye al exilio. Años después, con la ayuda de nuevos amigos y recordando quién es realmente, Simba debe regresar para reclamar su trono y salvar el reino.",
+    "funciones": [
+      {
+        "sala": "Salón 1",
+        "horarios": [
+          "13:00",
+          "19:00"
+        ]
+      },
+      {
+        "sala": "Salón 2",
+        "horarios": [
+          "16:00",
+          "21:00"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "conjuro",
+    "titulo": "El Conjuro",
+    "genero": "TERROR / SUSPENSO",
+    "duracion": "1 HORA Y 52 MINUTOS",
+    "rating": "8.6",
+    "imagen": "imagenes/El-conjuro.jpg",
+    "sinopsis": "Basada en hechos reales, narra la historia de los renombrados investigadores paranormales Ed y Lorraine Warren, quienes acuden a ayudar a una familia aterrorizada por una presencia oscura, maligna y destructiva dentro de su nueva granja aislada.",
+    "funciones": [
+      {
+        "sala": "Salón 2",
+        "horarios": [
+          "19:15",
+          "21:45"
+        ]
+      },
+      {
+        "sala": "Salón 3",
+        "horarios": [
+          "22:30"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "johnwick",
+    "titulo": "John Wick",
+    "genero": "ACCIÓN / THRILLER",
+    "duracion": "1 HORA Y 41 MINUTOS",
+    "rating": "8.9",
+    "imagen": "imagenes/john-wick.jpg",
+    "sinopsis": "Un implacable asesino a sueldo retirado decide salir de su letargo para vengarse de los mafiosos que irrumpieron en su casa, le robaron su auto y mataron al cachorro que le había dejado su difunta esposa como último regalo.",
+    "funciones": [
+      {
+        "sala": "Salón 1",
+        "horarios": [
+          "18:00",
+          "20:45"
+        ]
+      },
+      {
+        "sala": "Salón 3",
+        "horarios": [
+          "23:00"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kungfu_panda",
+    "titulo": "Kung Fu Panda",
+    "genero": "ANIMACIÓN / COMEDIA",
+    "duracion": "1 HORA Y 32 MINUTOS",
+    "rating": "8.7",
+    "imagen": "imagenes/kung_fu_panda.jpg",
+    "sinopsis": "Po es un oso panda torpe y perezoso que sueña en secreto con ser un maestro del kung fu. Su vida cambia por completo cuando, por un supuesto error del destino, es elegido como el legendario 'Guerrero Dragón' y debe entrenar duro para proteger a su valle de un temible leopardo de las nieves.",
+    "funciones": [
+      {
+        "sala": "Salón 2",
+        "horarios": [
+          "12:30",
+          "15:00"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oppenheimer",
+    "titulo": "Oppenheimer",
+    "genero": "BIOGRÁFICO / DRAMA",
+    "duracion": "3 HORAS",
+    "rating": "9.3",
+    "imagen": "imagenes/oppenheimer.jpg",
+    "sinopsis": "Sigue la vida del físico teórico J. Robert Oppenheimer mientras lidera el Proyecto Manhattan en la Segunda Guerra Mundial, una misión ultrasecreta enfocada en desarrollar las primeras armas nucleares de la historia, cambiando el destino del mundo para siempre.",
+    "funciones": [
+      {
+        "sala": "Salón 1",
+        "horarios": [
+          "17:30"
+        ]
+      },
+      {
+        "sala": "Salón 2",
+        "horarios": [
+          "20:30"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "duna_2",
+    "titulo": "Duna: Parte Dos",
+    "genero": "CIENCIA FICCIÓN / AVENTURA",
+    "duracion": "2 HORAS Y 46 MINUTOS",
+    "rating": "9.0",
+    "imagen": "imagenes/Duna-Parte-Dos.jpg",
+    "sinopsis": "Paul Atreides se une a la tribu de los Fremen en el peligroso planeta desértico de Arrakis. Mientras busca venganza contra los conspiradores que destruyeron a su familia, debe elegir entre el amor de su vida y el destino del universo para evitar un futuro terrible.",
+    "funciones": [
+      {
+        "sala": "Salón 3",
+        "horarios": [
+          "16:45",
+          "20:00"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mi_villano_4",
+    "titulo": "Mi Villano Favorito 4",
+    "genero": "ANIMACIÓN / AVENTURA",
+    "duracion": "1 HORA Y 34 MINUTOS",
+    "rating": "8.4",
+    "imagen": "imagenes/gru-4-mi-villano-favorito.jpg",
+    "sinopsis": "Gru y su familia dan la bienvenida a un nuevo miembro, Gru Jr., quien parece disfrutar de atormentar a su padre. Sin embargo, su tranquila vida se ve alterada cuando un antiguo y peligroso rival de la escuela de villanos escapa de prisión buscando venganza, obligándolos a mudarse a una casa de seguridad.",
+    "funciones": [
+      {
+        "sala": "Salón 1",
+        "horarios": [
+          "11:30",
+          "14:30"
+        ]
+      },
+      {
+        "sala": "Salón 2",
+        "horarios": [
+          "17:15"
+        ]
+      }
+    ]
+  }
+]
