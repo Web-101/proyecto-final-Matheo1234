@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMovie - Transacción Exitosa</title>
+    <link rel="stylesheet" href="estilos/recibo.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">Cine<span class="logo-highlight">Movie</span></a>
+        </div>
+    </header>
+
+    <main class="container confirmation-layout">
+        <section class="success-message-block">
+            <div class="status-badge">
+                <span class="status-indicator"></span>
+                TRANSACCIÓN EXITOSA
+            </div>
+            <h1 class="success-title">¡Disfruta la Función!</h1>
+            <p class="success-description">
+                Tu reservación ha sido confirmada. Hemos guardado una copia de tus boletos.
+                Presenta el código QR al ingresar a la sala.
+            </p>
+            <div class="thumbnail-container">
+                <img id="final-thumb" src="" class="thumbnail-img" alt="Póster">
+            </div>
+        </section>
+
+        <aside class="ticket-digital-container">
+            <div class="ticket-card">
+                <div class="ticket-header">
+                    <span>CINEMOVIE</span>
+                    <span id="final-codigo">---</span>
+                </div>
+
+                <div class="ticket-body">
+                    <div class="ticket-field">
+                        <span class="ticket-label">PELÍCULA</span>
+                        <h2 class="ticket-movie-name" id="final-title">---</h2>
+                    </div>
+
+                    <div class="ticket-row-grid">
+                        <div class="ticket-field">
+                            <span class="ticket-label">FECHA Y HORA</span>
+                            <p class="ticket-value" id="final-datetime">---</p>
+                        </div>
+                        <div class="ticket-field text-right">
+                            <span class="ticket-label">SALA</span>
+                            <p class="ticket-value" id="final-room">---</p>
+                        </div>
+                    </div>
+
+                    <div class="ticket-field">
+                        <span class="ticket-label">ASIENTOS</span>
+                        <p class="ticket-value highlight-seats" id="final-seats">---</p>
+                    </div>
+
+                    <div class="ticket-field">
+                        <span class="ticket-label">TOTAL PAGADO</span>
+                        <p class="ticket-value highlight-seats" id="final-total">$0.00</p>
+                    </div>
+
+                    <div class="ticket-dashed-line"></div>
+
+                    <div class="qr-wrapper">
+                        <div class="qr-box">
+                            <img src="" id="final-qr" class="qr-img" alt="Código QR">
+                        </div>
+                        <span class="qr-caption">SCAN ME</span>
+                    </div>
+                </div>
+
+                <div class="ticket-footer">
+                    <button class="btn-download-ticket" onclick="descargarTicket()">DESCARGAR TICKET</button>
+                    <a href="index.html" class="link-return">VOLVER AL INICIO</a>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <script src="js/recibo.js"></script>
+</body>
+</html>

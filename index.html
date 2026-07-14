@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos/cartelera.css">
+    <title>CineMovie</title>
+</head>
+<body>
+
+    <header class="header">
+        <div class="contenedor">
+            <a href="index.html" class="logo">CineMovie</a>
+            <nav class="nav">
+                <a href="index.html">INICIO</a>
+                <a href="#">CONTACTO</a>
+            </nav>
+            <div class="acciones-administrador">
+                <button type="button" class="boton-panel" onclick="abrirCompras()">MIS COMPRAS</button>
+                <button type="button" class="boton-panel boton-panel-reiniciar" onclick="reiniciarSistema()">REINICIAR</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="principal">
+        <div class="contenedor">
+            <h2 class="titulo-cartelera">Cartelera</h2>
+            <p class="subtitulo">Descubre los estrenos más esperados y las joyas del cine contemporáneo seleccionadas para los amantes del séptimo arte.</p>
+
+            <section id="contenedor-peliculas" class="grid-peliculas">
+                <p class="mensaje-carga">Cargando cartelera</p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor footer-content">
+            <div class="footer-links">
+                <a href="#">PRIVACIDAD</a>
+                <a href="#">TÉRMINOS</a>
+                <a href="#">SOPORTE</a>
+            </div>
+            <p>&copy; 2026 CINEMOVIE. TODOS LOS DERECHOS RESERVADOS.</p>
+        </div>
+    </footer>
+
+    <div class="fondo-modal" id="fondo-modal">
+        <div class="caja-modal">
+            <div class="caja-modal-encabezado">
+                <h3>Historial de Compras</h3>
+                <button type="button" class="boton-cerrar-modal" onclick="cerrarCompras()">CERRAR</button>
+            </div>
+            <div class="caja-modal-cuerpo" id="listado-compras">
+                <p class="mensaje-carga">Cargando compras</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/cartelera.js"></script>
+</body>
+</html>

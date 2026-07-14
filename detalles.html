@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos/horarios.css">
+    <title>CineMovie - Detalles</title>
+</head>
+<body>
+
+    <header class="header">
+        <div class="contenedor">
+            <a href="index.html" class="logo">Cine<span>Movie</span></a>
+            <nav class="nav">
+                <a href="index.html">INICIO</a>
+                <a href="index.html">CARTELERA</a>
+                <a href="#">CONTACTO</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="detalle-pelicula" id="detalle-pelicula">
+            <div class="contenedor detalle-contenido">
+                <div class="poster-pelicula">
+                    <img id="poster-img" src="" alt="Póster de la película">
+                </div>
+                <div class="info-pelicula">
+                    <p class="etiquetas" id="etiquetas-pelicula"></p>
+                    <h1 id="titulo-pelicula">Cargando</h1>
+                    <p class="genero" id="genero-pelicula"></p>
+                    <p class="sinopsis" id="sinopsis-pelicula"></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion-horarios contenedor">
+            <h2 class="titulo-seccion">Selección de Horarios</h2>
+            <div class="grid-salas" id="contenedor-salas">
+            </div>
+            <button id="btn-asientos" class="boton-continuar" disabled onclick="irAsientos()">SELECCIONAR ASIENTOS</button>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor">
+            <p>&copy; 2026 CINEMOVIE. TODOS LOS DERECHOS RESERVADOS.</p>
+        </div>
+    </footer>
+
+    <script src="js/horarios.js"></script>
+</body>
+</html>

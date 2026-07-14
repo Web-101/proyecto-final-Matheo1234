@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos/sala.css">
+    <title>CineMovie - Selección de Asientos</title>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">Cine<span class="logo-highlight">Movie</span></a>
+        </div>
+    </header>
+
+    <main class="container main-layout">
+        <section class="seating-section">
+            <h2 class="section-title">Selección de Asientos</h2>
+
+            <div class="screen-container">
+                <div class="screen-line"></div>
+                <p class="screen-text">PANTALLA</p>
+            </div>
+
+            <div id="seats-grid" class="seats-grid">
+                <!-- Los asientos se generan dinámicamente con JS -->
+            </div>
+
+            <div class="legend-container">
+                <div class="legend-item">
+                    <div class="seat-sample"></div>
+                    Disponible
+                </div>
+                <div class="legend-item">
+                    <div class="seat-sample occupied"></div>
+                    Ocupado
+                </div>
+                <div class="legend-item">
+                    <div class="seat-sample selected"></div>
+                    Seleccionado
+                </div>
+            </div>
+        </section>
+
+        <aside class="sidebar-ticket">
+            <div class="movie-card-preview">
+                <img id="ticket-movie-img" src="" class="ticket-movie-img" alt="Póster">
+            </div>
+            <h3 class="ticket-movie-title" id="ticket-movie-title">---</h3>
+
+            <div class="ticket-details-list">
+                <div class="ticket-detail-item" id="ticket-fecha">Fecha por definir</div>
+                <div class="ticket-detail-item" id="ticket-sala">Sala por definir</div>
+            </div>
+
+            <hr class="ticket-divider">
+
+            <div class="counter-section">
+                <span class="label-muted">ASIENTOS</span>
+                <span class="counter-number" id="contador-asientos">0</span>
+            </div>
+            <p class="p-asientos-lista" id="lista-asientos">Ninguno seleccionado</p>
+
+            <div class="total-section">
+                <span class="label-muted">TOTAL:</span>
+                <span class="total-price" id="total-precio">$0.00</span>
+            </div>
+
+            <button id="btn-confirmar" class="btn-confirm-selection" disabled onclick="confirmarSeleccion()">
+                CONFIRMAR SELECCIÓN
+            </button>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 CineMovie. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/sala.js"></script>
+</body>
+</html>
